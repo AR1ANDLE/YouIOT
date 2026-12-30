@@ -10,6 +10,7 @@
         private string $name;
         private string $serial;
         private DeviceStatus $status;
+        private int $location_id;
 
         public function __construct($id, $name, $serial, $status){
             $this -> id = $id;

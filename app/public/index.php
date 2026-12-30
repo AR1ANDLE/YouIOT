@@ -5,7 +5,7 @@ declare(strict_types=1);
 
 header('Content-Type: text/plain; charset=utf-8');
 
-echo 'PHP ' . PHP_VERSION . " is running\n";
+// echo 'PHP ' . PHP_VERSION . " is running\n";
 
 try {
     $dsn = sprintf(
@@ -16,19 +16,19 @@ try {
     );
     $pdo = new PDO($dsn, getenv('DB_USER'), getenv('DB_PASSWORD'));
 
-    echo 'Connected to PostgreSQL ' . $pdo->query('SHOW server_version')->fetchColumn() . "\n";
+    // echo 'Connected to PostgreSQL ' . $pdo->query('SHOW server_version')->fetchColumn() . "\n";
 } catch (PDOException $e) {
     http_response_code(500);
     error_log($e->getMessage());
-    echo "Database connection failed, see: docker compose logs php\n";
+    // echo "Database connection failed, see: docker compose logs php\n";
 }
 
 session_start();
 
 if(isset($_SESSION['userID'])){
-    header("Location: ../src/pages/home.php");
+    header("Location: /pages/home.php");
 } else {
-    header("Location: ../src/pages/login.php");
+    header("Location: /pages/login.php");
 }
 
 ?>

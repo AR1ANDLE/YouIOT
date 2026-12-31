@@ -6,7 +6,7 @@ class Location
     private string $adresse;
     private string $description;
 
-    public function __construct($id, $name, $adresse, $description)
+    public function __construct(int $id, string $name, string $adresse, string $description)
     {
         $this->id = $id;
         $this->name = $name;
@@ -14,7 +14,7 @@ class Location
         $this->description = $description;
     }
 
-    public function __get($name)
+    public function __get(string $name)
     {
         if (property_exists($this, $name)) {
             return $this->$name;
@@ -22,7 +22,7 @@ class Location
         return 'property error to be implemented';
     }
 
-    public function __set($name, $value)
+    public function __set(string $name, mixed $value)
     {
         if (property_exists($this, $name)) {
             $this->$name = $value;

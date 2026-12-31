@@ -71,5 +71,18 @@ abstract class Base
 
         return $stmt->rowCount() > 0;
     }
+
+    public function delete(Entity $entity): bool
+    {
+        $sql = "DELETE FROM {$this->table} WHERE id = :id";
+
+        $stmt = $this->pdo->prepare($sql);
+
+        $stmt->execute([
+            'id' => $entity->getId()
+        ]);
+
+        return $stmt->rowCount() > 0;
+    }
 }
 ?>

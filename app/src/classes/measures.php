@@ -1,6 +1,6 @@
 <?php
 use DateTimeImmutable;
-class Measure
+class Measure implements Entity
 {
     private int $id;
     private float $value;
@@ -9,23 +9,34 @@ class Measure
 
     public function __construct(int $id, float $value, DateTimeImmutable $recordedAt, int $sensor_id)
     {
-        $this -> id = $id;
-        $this -> value = $value;
-        $this -> recordedAt = $recordedAt;
-        $this -> sensor_id = $sensor_id;
+        $this->id = $id;
+        $this->value = $value;
+        $this->recordedAt = $recordedAt;
     }
-    
-    public function __get($name){
-        if(property_exists($this, $name)){
-            return $this -> $name;
+
+    public function __get($name)
+    {
+        if (property_exists($this, $name)) {
+            return $this->$name;
         }
         return 'error to be implemented';
     }
 
-    public function __set($name, $value){
-        if(property_exists($this, $name)){
-            $this -> $name = $value;
-        }
+    public function setID(int $id): void
+    {
+        $this->id = $id;
+    }
+
+    public function toArray(): array
+    {
+        return [
+            'value' => $this->value,
+            'recordedAt' => $this->recordedAt,
+        ];
+    }
+    public function getID(): int
+    {
+        return $this->id;
     }
 }
 ?>

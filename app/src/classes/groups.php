@@ -32,6 +32,9 @@ class Group implements Entity
             'description' => $this->description
         ];
     }
-
+    public function getID(): int
+    {
+        return $this->id;
+    }
 }
 ?>

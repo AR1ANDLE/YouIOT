@@ -41,4 +41,8 @@ class Location implements Entity
 
         throw new InvalidArgumentException("Unknown property: $name");
     }
+    public function getID(): int
+    {
+        return $this->id;
+    }
 }

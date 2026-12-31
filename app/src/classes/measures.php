@@ -31,8 +31,12 @@ class Measure implements Entity
     {
         return [
             'value' => $this->value,
-            'recordedAt' => $this->recordedAt, 
+            'recordedAt' => $this->recordedAt,
         ];
+    }
+    public function getID(): int
+    {
+        return $this->id;
     }
 }
 ?>

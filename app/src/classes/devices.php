@@ -38,8 +38,14 @@ class Device implements Entity
         ];
     }
 
-    public function setID(int $id): void {
-        $this -> id = $id;
+    public function setID(int $id): void
+    {
+        $this->id = $id;
+    }
+
+    public function getID(): int
+    {
+        return $this->id;
     }
 }
 ?>

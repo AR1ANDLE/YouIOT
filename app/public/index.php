@@ -15,7 +15,6 @@ try {
         getenv('DB_NAME')
     );
     $pdo = new PDO($dsn, getenv('DB_USER'), getenv('DB_PASSWORD'));
-
     // echo 'Connected to PostgreSQL ' . $pdo->query('SHOW server_version')->fetchColumn() . "\n";
 } catch (PDOException $e) {
     http_response_code(500);

@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "@tailwindcss/cli -i app/public/assets/css/home.tailwind.css -o app/public/assets/css/home.utilities.css --minify",
+    "watch:css": "@tailwindcss/cli -i app/public/assets/css/home.tailwind.css -o app/public/assets/css/home.utilities.css --watch"
   },
   "keywords": [],
   "author": "",

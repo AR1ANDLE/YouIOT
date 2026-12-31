@@ -24,10 +24,10 @@ try {
 
 session_start();
 
-if(isset($_SESSION['userID'])){
-    header("Location: /pages/home.php");
-} else {
-    header("Location: /pages/login.php");
-}
+// if(isset($_SESSION['userID'])){
+//     header("Location: /pages/home.php");
+// } else {
+//     header("Location: /pages/login.php");
+// }
 
 ?>

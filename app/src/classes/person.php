@@ -1,5 +1,5 @@
 <?php
-    class Person {
+    class Person implements Entity {
         private int $id;
         private string $first_name;
         private string $last_name;
@@ -22,10 +22,17 @@
             }
         }
 
-        public function __set($name, $value){
-            if(property_exists($this, $name)){
-                $this -> $name = $value;
-            }
+        public function setID(int $id): void {
+            $this -> id = $id;
+        }
+
+        public function toArray(): array {
+            return [
+                'first_name' => $this->first_name,
+                'last_name' => $this->last_name,
+                'email' => $this->email,
+                'password' => $this->password
+            ];
         }
     }
 ?>

@@ -23,5 +23,30 @@ abstract class Base
         $row = $stmt->fetch(PDO::FETCH_ASSOC);
         return $row === false ? null : $row;
     }
+    public function add(Entity $entity): int
+    {
+        $data = $entity->toArray();
+
+        $columns = array_keys($data);
+
+        $values = array_map(
+            fn($column) => ":$column",
+            $columns
+        );
+
+        $sql = "INSERT INTO {$this->table}
+            (" . implode(', ', $columns) . ")
+            VALUES (" . implode(', ', $values) . ")
+            RETURNING id";
+
+        $stmt = $this->pdo->prepare($sql);
+        $stmt->execute($data);
+
+        $id = (int) $stmt->fetchColumn();
+
+        $entity->setId($id);
+
+        return $id;
+    }
 }
 ?>

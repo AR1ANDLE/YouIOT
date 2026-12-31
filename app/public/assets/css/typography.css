@@ -12,7 +12,8 @@
 body.page-home,
 body.page-dashboard,
 body.page-login,
-body.page-register {
+body.page-register,
+body.page-profile {
     font-family: var(--font-interface);
     font-size: var(--type-body);
     line-height: 1.5;
@@ -29,31 +30,43 @@ body.page-register {
 .page-login h1,
 .page-login h2,
 .page-register h1,
-.page-register h2 {
+.page-register h2,
+.page-profile h1,
+.page-profile h2,
+.page-profile h3 {
     font-family: var(--font-display);
 }
 
 .page-home .sidebar-label,
-.page-dashboard .sidebar-label { font-size: var(--type-caption); }
+.page-dashboard .sidebar-label,
+.page-profile .sidebar-label { font-size: var(--type-caption); }
 .page-home .nav-link,
-.page-dashboard .nav-link { font-size: 15px; }
+.page-dashboard .nav-link,
+.page-profile .nav-link { font-size: 15px; }
 .page-home .nav-count { font-size: var(--type-caption); }
 .page-home .help-card strong,
 .page-dashboard .help-card strong { font-size: 15px; }
+.page-profile .help-card strong { font-size: 15px; }
 .page-home .help-card p,
 .page-home .help-card a,
 .page-dashboard .help-card p,
 .page-dashboard .help-card a { font-size: var(--type-caption); }
+.page-profile .help-card p,
+.page-profile .help-card a { font-size: var(--type-caption); }
 .page-home .profile-copy strong,
 .page-dashboard .profile-copy strong { font-size: var(--type-label); }
+.page-profile .profile-copy strong { font-size: var(--type-label); }
 .page-home .profile-copy span,
 .page-dashboard .profile-copy span { font-size: var(--type-caption); }
+.page-profile .profile-copy span { font-size: var(--type-caption); }
 .page-home .breadcrumbs,
 .page-dashboard .breadcrumbs { font-size: var(--type-label); }
+.page-profile .breadcrumbs { font-size: var(--type-label); }
 .page-home .search-box input { font-size: var(--type-label); }
 
 .page-home h1,
-.page-dashboard h1 {
+.page-dashboard h1,
+.page-profile h1 {
     font-size: clamp(30px, 2.4vw, var(--type-page-title));
     line-height: 1.2;
     letter-spacing: -.8px;
@@ -130,6 +143,28 @@ body.page-register {
 .page-dashboard .cancel-button,
 .page-dashboard .save-device-button { font-size: var(--type-label); }
 
+.page-profile .profile-back-link { font-size: var(--type-caption); }
+.page-profile .top-avatar { font-size: var(--type-caption); }
+.page-profile .profile-page-heading .eyebrow { font-size: var(--type-caption); }
+.page-profile .profile-page-heading .welcome-copy { font-size: var(--type-copy); }
+.page-profile .profile-identity h2 { font-size: 21px; }
+.page-profile .profile-identity p { font-size: var(--type-caption); }
+.page-profile .preview-tag { font-size: var(--type-caption); }
+.page-profile .profile-section-heading h3,
+.page-profile .preference-card h2 { font-size: var(--type-section); }
+.page-profile .profile-section-heading p,
+.page-profile .profile-form label > span { font-size: var(--type-caption); }
+.page-profile .profile-form input { font-size: 16px; }
+.page-profile .edit-profile-button,
+.page-profile .profile-cancel-button,
+.page-profile .profile-save-button,
+.page-profile .preference-row strong { font-size: var(--type-caption); }
+.page-profile .preference-card > p,
+.page-profile .profile-form-note { font-size: var(--type-caption); }
+.page-profile .preference-row small { font-size: var(--type-caption); }
+.page-profile .preference-feedback,
+.page-profile .profile-disclaimer { font-size: var(--type-caption); }
+
 .page-login .visual-eyebrow,
 .page-register .visual-eyebrow { font-size: var(--type-caption); }
 .page-login .visual-copy h1,
@@ -178,7 +213,8 @@ body.page-register {
 
 @media (max-width: 680px) {
     .page-home h1,
-    .page-dashboard h1 { font-size: clamp(28px, 7vw, 32px); }
+    .page-dashboard h1,
+    .page-profile h1 { font-size: clamp(28px, 7vw, 32px); }
     .page-home .stat-foot { font-size: 11px; }
     .page-home .chart-legend { font-size: 11px; }
     .page-dashboard .device-page-heading .welcome-copy { font-size: var(--type-caption); }

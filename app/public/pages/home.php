@@ -82,7 +82,7 @@ $escape = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTE
                 </div>
                 <div class="profile">
                     <div class="avatar">JD</div>
-                    <div class="profile-copy"><strong><?= $escape($homeDashboard['user_name']) ?></strong><span>Home owner</span></div>
+                    <a class="profile-copy" href="profile.html"><strong><?= $escape($homeDashboard['user_name']) ?></strong><span>Home owner</span></a>
                     <button class="more-button" type="button" aria-label="Profile options">···</button>
                 </div>
             </div>

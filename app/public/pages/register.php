@@ -25,8 +25,9 @@ $escape = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTE
     <?php if (is_file(__DIR__ . '/../assets/css/home.utilities.css')): ?>
         <link rel="stylesheet" href="../assets/css/home.utilities.css">
     <?php endif; ?>
+    <link rel="stylesheet" href="../assets/css/typography.css">
 </head>
-<body>
+<body class="page-register">
     <main class="auth-page">
         <div class="auth-shell register-shell">
             <section class="auth-visual" aria-label="YouIOT smart home">

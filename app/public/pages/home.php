@@ -33,8 +33,9 @@ $escape = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTE
     <?php if (is_file(__DIR__ . '/../assets/css/home.utilities.css')): ?>
         <link rel="stylesheet" href="../assets/css/home.utilities.css">
     <?php endif; ?>
+    <link rel="stylesheet" href="../assets/css/typography.css">
 </head>
-<body>
+<body class="page-home">
     <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
         <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4M10 10h4v4h-4z"/></symbol>
@@ -64,7 +65,7 @@ $escape = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTE
             <div class="sidebar-label">WORKSPACE</div>
             <nav class="side-nav" aria-label="Main navigation">
                 <a class="nav-link is-active" href="#overview"><svg><use href="#i-grid"/></svg><span>Overview</span></a>
-                <a class="nav-link" href="#devices"><svg><use href="#i-cpu"/></svg><span>My devices</span><span class="nav-count">8</span></a>
+                <a class="nav-link" href="dashboard.php"><svg><use href="#i-cpu"/></svg><span>My devices</span><span class="nav-count"><?= $deviceCount ?></span></a>
                 <a class="nav-link" href="#insights"><svg><use href="#i-chart"/></svg><span>Insights</span></a>
                 <a class="nav-link" href="#rooms"><svg><use href="#i-map"/></svg><span>Rooms</span></a>
             </nav>

@@ -117,6 +117,7 @@ $escape = static fn(string $value): string => htmlspecialchars($value, ENT_QUOTE
                     </form>
 
                     <div class="auth-divider"><span></span><small>SECURE ACCESS</small><span></span></div>
+                    <p class="support-note account-note">New to YouIOT? <a href="register.php">Create an account</a></p>
                     <p class="support-note">Need help getting in? Contact your home administrator.</p>
                     <p class="privacy-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg> Your connection is protected and private.</p>
                 </div>

@@ -97,6 +97,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 .auth-divider span { height: 1px; flex: 1; background: #eceef2; }
 .auth-divider small { color: #929baa; font-size: 9px; font-weight: 700; letter-spacing: 1px; }
 .support-note { margin: 0; color: #687385; text-align: center; font-size: 11px; line-height: 1.6; }
+.account-note { margin-bottom: 7px; }
 .support-note a { color: #d7521a; font-weight: 600; }
 .privacy-note { display: flex; align-items: center; justify-content: center; gap: 7px; margin: 27px 0 0; color: #828c9b; font-size: 10px; }
 .privacy-note svg { width: 14px; height: 14px; color: #46a978; }

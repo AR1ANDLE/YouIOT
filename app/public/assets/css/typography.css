@@ -1,0 +1,240 @@
+:root {
+    --font-interface: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-display: 'Manrope', var(--font-interface);
+    --type-body: 16px;
+    --type-copy: 14px;
+    --type-label: 13px;
+    --type-caption: 12px;
+    --type-section: 19px;
+    --type-page-title: 34px;
+}
+
+body.page-home,
+body.page-dashboard,
+body.page-login,
+body.page-register,
+body.page-profile {
+    font-family: var(--font-interface);
+    font-size: var(--type-body);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+.page-home h1,
+.page-home h2,
+.page-home h3,
+.page-dashboard h1,
+.page-dashboard h2,
+.page-dashboard h3,
+.page-login h1,
+.page-login h2,
+.page-register h1,
+.page-register h2,
+.page-profile h1,
+.page-profile h2,
+.page-profile h3 {
+    font-family: var(--font-display);
+}
+
+.page-home .sidebar-label,
+.page-dashboard .sidebar-label,
+.page-profile .sidebar-label { font-size: var(--type-caption); }
+.page-home .nav-link,
+.page-dashboard .nav-link,
+.page-profile .nav-link { font-size: 15px; }
+.page-home .nav-count { font-size: var(--type-caption); }
+.page-home .help-card strong,
+.page-dashboard .help-card strong { font-size: 15px; }
+.page-profile .help-card strong { font-size: 15px; }
+.page-home .help-card p,
+.page-home .help-card a,
+.page-dashboard .help-card p,
+.page-dashboard .help-card a { font-size: var(--type-caption); }
+.page-profile .help-card p,
+.page-profile .help-card a { font-size: var(--type-caption); }
+.page-home .profile-copy strong,
+.page-dashboard .profile-copy strong { font-size: var(--type-label); }
+.page-profile .profile-copy strong { font-size: var(--type-label); }
+.page-home .profile-copy span,
+.page-dashboard .profile-copy span { font-size: var(--type-caption); }
+.page-profile .profile-copy span { font-size: var(--type-caption); }
+.page-home .breadcrumbs,
+.page-dashboard .breadcrumbs { font-size: var(--type-label); }
+.page-profile .breadcrumbs { font-size: var(--type-label); }
+.page-home .search-box input { font-size: var(--type-label); }
+
+.page-home h1,
+.page-dashboard h1,
+.page-profile h1 {
+    font-size: clamp(30px, 2.4vw, var(--type-page-title));
+    line-height: 1.2;
+    letter-spacing: -.8px;
+}
+.page-home .eyebrow,
+.page-dashboard .eyebrow { font-size: var(--type-caption); }
+.page-home .welcome-copy,
+.page-dashboard .welcome-copy { font-size: var(--type-copy); line-height: 1.55; }
+.page-home .today-chip,
+.page-home .today-chip strong { font-size: var(--type-label); }
+.page-home .hero-kicker { font-size: var(--type-caption); }
+.page-home .hero-copy h2 { font-size: clamp(26px, 2.5vw, 32px); }
+.page-home .hero-copy p { font-size: var(--type-copy); line-height: 1.55; }
+.page-home .hero-link { font-size: var(--type-label); }
+.page-home .stat-label { font-size: var(--type-label); }
+.page-home .stat-value { font-size: 29px; }
+.page-home .stat-unit { font-size: var(--type-label); }
+.page-home .stat-tag,
+.page-home .stat-trend { font-size: var(--type-caption); }
+.page-home .stat-foot { font-size: var(--type-caption); line-height: 1.4; white-space: normal; }
+.page-home .panel-heading h2 { font-size: 17px; }
+.page-home .panel-heading p { font-size: var(--type-caption); line-height: 1.45; }
+.page-home .chart-summary > strong { font-size: 25px; }
+.page-home .chart-summary small,
+.page-home .chart-compare,
+.page-home .x-axis,
+.page-home .y-axis,
+.page-home .chart-legend { font-size: 11px; }
+.page-home .comfort-note { font-size: var(--type-caption); line-height: 1.5; }
+.page-home .comfort-details strong { font-size: var(--type-label); }
+.page-home .condition-label { font-size: 11px; }
+.page-home .count-pill { font-size: var(--type-caption); }
+.page-home .text-link { font-size: var(--type-caption); }
+.page-home .device-state { font-size: 11px; }
+.page-home .device-name-row h3 { font-size: var(--type-label); }
+.page-home .device-name-row > div > span { font-size: var(--type-caption); }
+.page-home .device-reading { font-size: 17px; }
+.page-home .device-reading > span { font-size: var(--type-caption); }
+.page-home .device-reading small { font-size: var(--type-caption); }
+.page-home .page-footer,
+.page-home .empty-search { font-size: var(--type-caption); }
+
+.page-dashboard .dashboard-home-link { font-size: var(--type-caption); }
+.page-dashboard .device-page-heading .eyebrow { font-size: var(--type-caption); }
+.page-dashboard .add-device-button { font-size: var(--type-label); }
+.page-dashboard .summary-label { font-size: var(--type-caption); }
+.page-dashboard .summary-card strong { font-size: 26px; }
+.page-dashboard .summary-note { font-size: var(--type-caption); }
+.page-dashboard .manager-title-row h2 { font-size: var(--type-section); }
+.page-dashboard .manager-heading p { font-size: var(--type-caption); line-height: 1.5; }
+.page-dashboard .demo-badge { font-size: var(--type-caption); }
+.page-dashboard .manager-search input,
+.page-dashboard .filter-field select { font-size: var(--type-label); }
+.page-dashboard .filter-field > span { font-size: var(--type-caption); }
+.page-dashboard .clear-filters { font-size: var(--type-label); }
+.page-dashboard .device-table th { font-size: var(--type-caption); }
+.page-dashboard .device-table td { font-size: var(--type-caption); }
+.page-dashboard .device-cell-copy strong { font-size: var(--type-caption); }
+.page-dashboard .device-cell-copy > span { font-size: var(--type-caption); }
+.page-dashboard .type-badge,
+.page-dashboard .status-badge { font-size: var(--type-caption); }
+.page-dashboard .empty-devices strong { font-size: var(--type-label); }
+.page-dashboard .empty-devices p,
+.page-dashboard .empty-devices button { font-size: var(--type-caption); }
+.page-dashboard .table-footer { font-size: var(--type-caption); }
+.page-dashboard .device-form > label,
+.page-dashboard .form-field-row label { font-size: var(--type-caption); }
+.page-dashboard .device-form > input,
+.page-dashboard .form-field-row input,
+.page-dashboard .form-field-row select { font-size: var(--type-label); }
+.page-dashboard .dialog-eyebrow { font-size: var(--type-caption); }
+.page-dashboard .dialog-heading h2 { font-size: 24px; }
+.page-dashboard .form-error { font-size: var(--type-caption); }
+.page-dashboard .cancel-button,
+.page-dashboard .save-device-button { font-size: var(--type-label); }
+
+.page-profile .profile-back-link { font-size: var(--type-caption); }
+.page-profile .top-avatar { font-size: var(--type-caption); }
+.page-profile .profile-page-heading .eyebrow { font-size: var(--type-caption); }
+.page-profile .profile-page-heading .welcome-copy { font-size: var(--type-copy); }
+.page-profile .profile-identity h2 { font-size: 21px; }
+.page-profile .profile-identity p { font-size: var(--type-caption); }
+.page-profile .preview-tag { font-size: var(--type-caption); }
+.page-profile .profile-section-heading h3,
+.page-profile .preference-card h2 { font-size: var(--type-section); }
+.page-profile .profile-section-heading p,
+.page-profile .profile-form label > span { font-size: var(--type-caption); }
+.page-profile .profile-form input { font-size: 16px; }
+.page-profile .edit-profile-button,
+.page-profile .profile-cancel-button,
+.page-profile .profile-save-button,
+.page-profile .preference-row strong { font-size: var(--type-caption); }
+.page-profile .preference-card > p,
+.page-profile .profile-form-note { font-size: var(--type-caption); }
+.page-profile .preference-row small { font-size: var(--type-caption); }
+.page-profile .preference-feedback,
+.page-profile .profile-disclaimer { font-size: var(--type-caption); }
+
+.page-login .visual-eyebrow,
+.page-register .visual-eyebrow { font-size: var(--type-caption); }
+.page-login .visual-copy h1,
+.page-register .visual-copy h1 {
+    font-size: clamp(36px, 3.8vw, 46px);
+    line-height: 1.16;
+    letter-spacing: -1.5px;
+}
+.page-login .visual-copy p,
+.page-register .visual-copy p { font-size: 15px; line-height: 1.7; }
+.page-login .visual-footer strong,
+.page-register .visual-footer strong { font-size: var(--type-caption); }
+.page-login .visual-footer small,
+.page-register .visual-footer small { font-size: var(--type-caption); }
+.page-login .footer-status,
+.page-register .footer-status { font-size: var(--type-caption); }
+.page-login .form-eyebrow,
+.page-register .form-eyebrow { font-size: var(--type-caption); }
+.page-login .form-intro h2,
+.page-register .form-intro h2 { font-size: clamp(28px, 2.6vw, 34px); line-height: 1.2; }
+.page-login .form-intro p,
+.page-register .form-intro p { font-size: var(--type-copy); line-height: 1.55; }
+.page-login .form-alert,
+.page-register .form-alert { font-size: var(--type-caption); }
+.page-login .field-label,
+.page-register .field-label { font-size: var(--type-label); }
+.page-login .input-wrap input,
+.page-register .input-wrap input { font-size: 16px; }
+.page-login .text-action { font-size: var(--type-caption); }
+.page-login .password-help { font-size: var(--type-caption); }
+.page-login .remember-row,
+.page-register .register-consent { font-size: var(--type-caption); }
+.page-login .submit-button,
+.page-register .submit-button { font-size: 15px; }
+.page-login .auth-divider small,
+.page-register .auth-divider small { font-size: var(--type-caption); }
+.page-login .support-note,
+.page-register .register-login { font-size: var(--type-caption); }
+.page-login .privacy-note,
+.page-register .privacy-note { font-size: var(--type-caption); }
+.page-register .password-hint { font-size: var(--type-caption); }
+
+@media (max-width: 900px) {
+    .page-home .mini-bars { display: none; }
+}
+
+@media (max-width: 680px) {
+    .page-home h1,
+    .page-dashboard h1,
+    .page-profile h1 { font-size: clamp(28px, 7vw, 32px); }
+    .page-home .stat-foot { font-size: 11px; }
+    .page-home .chart-legend { font-size: 11px; }
+    .page-dashboard .device-page-heading .welcome-copy { font-size: var(--type-caption); }
+    .page-dashboard .device-table td { font-size: 12px; }
+    .page-dashboard .device-table td::before { font-size: 11px; }
+    .page-dashboard .summary-label { font-size: 11px; }
+    .page-dashboard .demo-badge { font-size: 11px; }
+    .page-login .visual-copy h1,
+    .page-register .visual-copy h1 { font-size: clamp(28px, 6vw, 34px); }
+    .page-login .visual-eyebrow,
+    .page-register .visual-eyebrow { font-size: 10px; }
+    .page-login .form-intro h2,
+    .page-register .form-intro h2 { font-size: 29px; }
+}
+
+@media (max-width: 420px) {
+    .page-dashboard .summary-label { font-size: var(--type-caption); }
+    .page-dashboard .demo-badge { font-size: 10px; }
+    .page-login .visual-copy h1,
+    .page-register .visual-copy h1 { font-size: 27px; }
+    .page-login .form-intro h2,
+    .page-register .form-intro h2 { font-size: 27px; }
+}
